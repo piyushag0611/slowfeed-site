@@ -1,3 +1,5 @@
+<img src="icon-128.png" alt="Slowfeed icon: a snail whose shell is a post card" width="96" height="96">
+
 # Slowfeed privacy policy
 
 _Last updated: 25 December 2026_
